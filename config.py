@@ -1,0 +1,3 @@
+# Configuration Supabase
+SUPABASE_URL = "https://tuffjqrrukbktxipjkpd.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR1ZmZqcXJydWtia3R4aXBqa3BkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgzMDI3NzUsImV4cCI6MjA3Mzg3ODc3NX0.5kjuvDfSt-wFWcMcD0A3HuoxDukOXE3CmQH9XiqEs1o"

@@ -1,0 +1,19 @@
+[global]
+developmentMode = false
+
+[server]
+port = 8501
+enableCORS = false
+enableXsrfProtection = true
+maxUploadSize = 200
+maxMessageSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#667eea"
+backgroundColor = "#E8F4FD"
+secondaryBackgroundColor = "#F0F8FF"
+textColor = "#2C3E50"
+font = "sans serif"
